@@ -1,6 +1,6 @@
 # Linux Download Guide
 
-_Follow these steps for downloading and setting up our Signal.web3 Alpha on Linux
+_Follow these steps for downloading and setting up our Signal.web3 Alpha on Linux_
 
 ### Download Signal.web3
 * Click “Download for Linux” to initiate the download process 
