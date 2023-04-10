@@ -1,6 +1,6 @@
 # Windows Download Guide
 
-_Follow these steps for downloading and setting up our Signal.web3 Alpha on Windows
+_Follow these steps for downloading and setting up our Signal.web3 Alpha on Windows_
 
 ### Download Signal.web3
 * Click “Download for Windows” to initiate the download process 
