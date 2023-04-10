@@ -5,9 +5,9 @@ Welcome to 3NUM’s Signal.web3 For Public Numbers Alpha Setup support wiki! We'
 ### Download/Setup Guide
 > [MacOS Download + Setup Guide](https://github.com/3numdao/Signal.web3-Desktop/wiki/MacOS-Download---Setup-Guide)
 
-> Windows Download Guide
+> [Windows Download + Setup Guide](https://github.com/3numdao/Signal.web3-Desktop/wiki/Windows-Download-Guide)
 
-> [Linux Download Guide](https://github.com/3numdao/Signal.web3-Desktop/wiki/Linux-Download-Guide)
+> [Linux Download + Setup Guide](https://github.com/3numdao/Signal.web3-Desktop/wiki/Linux-Download-Guide)
 
 ### FAQ
 > [Read Our FAQ's](https://github.com/3numdao/Signal.web3-Desktop/wiki/FAQ's)
