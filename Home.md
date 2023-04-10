@@ -13,7 +13,7 @@ Welcome to 3NUM’s Signal.web3 For Public Numbers Alpha Setup support wiki! We'
 > [Read Our FAQ's](https://github.com/3numdao/Signal.web3-Desktop/wiki/FAQ's)
 
 ### ToS
-> Signal.web3 Terms of Service
+> [Signal.web3 Terms of Service](https://github.com/3numdao/Signal.web3-Desktop/wiki/ToS)
 
 ### Video Guide
 > [View On YouTube](https://youtu.be/D8Plr4Fs87w)
