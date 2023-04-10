@@ -10,7 +10,7 @@ Welcome to 3NUM’s Signal.web3 For Public Numbers Alpha Setup support wiki! We'
 > Linux Download Guide
 
 ### FAQ
-> Read our FAQ's
+> [Read Our FAQ's](https://github.com/3numdao/Signal.web3-Desktop/wiki/FAQ's)
 
 ### ToS
 > Signal.web3 Terms of Service
