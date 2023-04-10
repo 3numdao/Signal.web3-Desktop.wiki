@@ -9,7 +9,7 @@ _Follow these steps for downloading and setting up our Signal.web3 Alpha on MacO
 * Your .dmg should start downloading automatically
 * Click the .dmg file in your downloads folder
 * Add the Signal.web3 Icon into your Applications folder
-* Open the Signal.web3 application *(you will get a warning stating “Signal.web3” is an app downloaded from the Internet. Are you sure you want to open it?” and will need to click “Open”)
+* Open the Signal.web3 application _(you will get a warning stating “Signal.web3” is an app downloaded from the Internet. Are you sure you want to open it?” and will need to click “Open”)_
 
 ## Link Your Existing Signal
 In order to use our Signal.web3 alpha, you will need to link your existing Signal account:
