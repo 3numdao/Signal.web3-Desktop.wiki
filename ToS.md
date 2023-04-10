@@ -97,4 +97,4 @@ Please also read our Terms which also governs the terms of this Privacy Policy.
 
 ### **Contact Us**
 
-If you have questions about our Privacy Policy please contact us on our [[Discord](https://discord.gg/CJdkFerzQa)](https://discord.gg/CJdkFerzQa).
+If you have questions about our Privacy Policy please contact us on our [[Discord](https://discord.gg/CJdkFerzQa)].
